@@ -1,0 +1,1 @@
+window.scrapbook = {"photos":[{"src":"media/01.jpg","title":"Para sa’yo"},{"src":"media/02.jpg","title":"One for the memory book"}],"videos":[{"src":"media/film.mp4","title":"A little moment"}],"music":null};

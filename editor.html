@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scrapbook editor</title><style>
+*{box-sizing:border-box}body{max-width:740px;margin:0 auto;background:#f9e7e8;color:#214a37;padding:36px 20px;font:16px/1.5 system-ui}h1,h2{font-family:Georgia;font-weight:400}h1{font-size:44px;line-height:1.1}fieldset{border:1px solid #bdaab1;border-radius:12px;background:#fffbf6;margin:20px 0;padding:20px}label,legend{font-weight:600}label{display:block;margin:12px 0}input{max-width:100%;margin:6px 0;font:inherit}input[type=text]{width:100%;padding:8px}button{padding:8px 13px;border-radius:20px;background:#214a37;color:white;border:0;cursor:pointer}li{margin:8px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}ul{padding:0}small{display:block}button:disabled{opacity:.5}#save{font-size:16px;padding:12px 20px}</style>
+<h1>Your scrapbook editor</h1>
+<p>Choose the extracted scrapbook folder to start. Your edits stay on this device until you download and publish the new ZIP.</p>
+<label>Scrapbook folder <input id="folder" type="file" webkitdirectory></label>
+<fieldset id="controls" disabled><legend>Personalize your album</legend>
+<h2>Photos</h2><p>The first photo is your cover. Edit the captions below.</p><input id="photos" aria-label="Add photos" type="file" multiple accept="image/jpeg,image/png,image/webp,image/gif,image/avif"><ul id="photoList"></ul>
+<h2>Videos</h2><input id="videos" aria-label="Add videos" type="file" multiple accept="video/mp4,video/webm"><ul id="videoList"></ul>
+<h2>Background music</h2><p>Choose an audio file you have permission to publish. For your requested track, use “No. 1 Party Anthem” by Arctic Monkeys if you have those rights.</p><input id="music" type="file" aria-label="Choose music" accept="audio/mpeg,audio/mp4,audio/ogg,audio/wav,.m4a"><ul id="musicList"></ul>
+<button id="save">Download personalized ZIP</button></fieldset><p id="status" role="status"></p><script src="zip.js"></script><script src="editor.js"></script></html>

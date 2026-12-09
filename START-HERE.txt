@@ -1,0 +1,8 @@
+OUR SCRAPBOOK
+1. Extract the entire ZIP. On your computer, open editor.html in Chrome or Edge.
+2. Click the scrapbook folder picker and select the extracted folder containing index.html. Your browser may call this an upload; the editor reads files locally.
+3. Select photos and videos in batches. You can add more batches, change captions and remove the sample items. The first remaining photo becomes the cover. JPEG or PNG and H.264 MP4 work well across devices.
+4. For music, select a licensed audio file, then edit its display title. The visitor taps Play music to start it. Playback loops and pauses for videos.
+5. Click Download personalized ZIP before closing the editor. Extract that ZIP and open index.html to preview. To keep editing later, use editor.html from that new folder.
+6. Edit letter.txt for the hosted letter. Local file previews show the sample letter.
+7. Upload the extracted files and media folder to your scrapbook's GitHub repository. Keep index.html at the top level. For an existing site, choose its connected repository and deployment branch. A connected Vercel project can deploy the commit. GitHub browser uploads allow 25 MiB per file; upload large collections in batches.
